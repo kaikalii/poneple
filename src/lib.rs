@@ -1,9 +1,6 @@
 #![allow(clippy::self_named_constructors)]
 
-use std::{
-    fmt::{self, Display},
-    ops::*,
-};
+use std::{fmt, ops::*};
 
 #[derive(Clone, Copy, PartialEq, Eq, Default)]
 pub enum PSign {
