@@ -291,7 +291,7 @@ impl<T: POps> Not for Pon<T> {
 
 impl<T: POps> PartialEq for Pon<T> {
     fn eq(&self, other: &Self) -> bool {
-        self.sign == other.sign && (self.val == other.val || self.val == T::ZERO)
+        (self.sign == other.sign || self.val == T::ZERO) && self.val == other.val
     }
 }
 impl<T: POps> Eq for Pon<T> {}
